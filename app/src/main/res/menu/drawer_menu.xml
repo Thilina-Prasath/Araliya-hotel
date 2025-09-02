@@ -1,0 +1,43 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/profile"
+        android:title="Profile"
+        app:actionLayout="@layout/nav_item_icon"/>
+
+    <item
+        android:id="@+id/nav_offers"
+        android:title="Offers"
+        app:actionLayout="@layout/nav_item_right_icon"/>
+
+    <item
+        android:id="@+id/nav_beach_resort"
+        android:title="Araliya Beach Resort"
+        app:actionLayout="@layout/nav_item_right_icon"/>
+
+    <item
+        android:id="@+id/nav_green_city"
+        android:title="Araliya Green City"
+        app:actionLayout="@layout/nav_item_right_icon"/>
+
+    <item
+        android:id="@+id/nav_beach_hill"
+        android:title="Araliya Green Hills"
+        app:actionLayout="@layout/nav_item_right_icon"/>
+
+    <item
+        android:id="@+id/nav_red"
+        android:title="Araliya Red"
+        app:actionLayout="@layout/nav_item_right_icon"/>
+
+    <item
+        android:id="@+id/nav_sudu_araliya"
+        android:title="Hotel Sudu Araliya"
+        app:actionLayout="@layout/nav_item_right_icon"/>
+
+    <item
+        android:id="@+id/signout"
+        android:title="Logout"
+        app:actionLayout="@layout/nav_item_right"/>
+</menu>
